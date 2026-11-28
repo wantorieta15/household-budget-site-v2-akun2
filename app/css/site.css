@@ -7,9 +7,10 @@
   --krem: #faf3e3;
   --krem-kartu: #fffdf7;
   --emas: #c98a2e;
+  --emas-teks: #8a5f14; /* emas untuk TEKS (kontras > 4,5:1); --emas hanya isi grafik */
   --hijau: #2e7d5b;
   --teks: #2e1a38;
-  --redup: #8a7a90;
+  --redup: #6b5a72; /* digelapkan dari #8a7a90: kontras vs krem 5,7:1 (dulu 3,5:1) */
   --garis: #e5dcc8;
 }
 
@@ -134,6 +135,22 @@ h3 { margin: 0; font-size: 18px; color: var(--terong-tua); }
 .angka-besar .satuan { font-size: 18px; font-weight: 600; color: var(--redup); }
 .catatan { color: #5c4a66; font-size: 14.5px; margin: 10px 0 0; }
 .peringatan { color: #a1272e; }
+
+/* ---- panel juri (Beranda) ---- */
+.panel-juri { background: #f6ecd7; border: 1px solid var(--emas); }
+.panel-juri h2 { margin-bottom: 8px; }
+.panel-juri ul { margin: 0; padding-left: 20px; font-size: 15px; }
+.panel-juri li { margin: 6px 0; }
+
+/* ---- cek sehat (Rencana) ---- */
+.cek-sehat { list-style: none; margin: 12px 0 0; padding: 0; }
+.cek-sehat li { margin: 8px 0; font-size: 15px; }
+.cek-ok { color: var(--hijau); font-weight: 800; }
+.cek-gagal { color: #a1272e; font-weight: 800; }
+
+/* ---- langkah berhitung (Dana Darurat) ---- */
+.langkah { margin: 10px 0 0; padding-left: 22px; font-size: 15px; color: #5c4a66; }
+.langkah li { margin: 6px 0; }
 canvas { width: 100%; display: block; }
 
 .legenda { list-style: none; margin: 12px 0 0; padding: 0; font-size: 14.5px; }
@@ -283,14 +300,25 @@ input[type="number"]:focus, input[type="text"]:focus {
 .bottomnav a.aktif { background: var(--emas); color: var(--terong-tua); font-weight: 700; }
 
 @media (max-width: 860px) {
-  .grid-kartu { grid-template-columns: repeat(2, 1fr); }
-  .grid-dua, .grid-tiga { grid-template-columns: 1fr; }
+  #app { padding: 20px 16px 8px; }
+  .grid-kartu { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .grid-dua, .grid-tiga { grid-template-columns: 1fr; gap: 12px; }
   .tips-daftar, .form-grid { grid-template-columns: 1fr; }
   .topnav { display: none; }
   .bottomnav { display: flex; }
   h1 { font-size: 27px; }
-  .kartu-angka { font-size: 22px; }
+  .hero-sub { font-size: 16px; }
+  .panel { padding: 16px; margin-bottom: 14px; }
+  .panel-juri { padding: 14px 16px; }
+  .kartu { padding: 14px 12px; }
+  .kartu-label { font-size: 12.5px; }
+  .kartu-angka { font-size: 19px; } /* "Rp 18.750.000" muat dalam kartu 2 kolom */
   .angka-besar { font-size: 27px; }
-  .tabel { font-size: 13.5px; }
-  .tabel th, .tabel td { padding: 7px 5px; }
+  /* Baris input: label di atas, kolom Rp + input di bawah — input tidak terjepit. */
+  .baris-input { grid-template-columns: auto 1fr; }
+  .baris-input label { grid-column: 1 / -1; }
+  /* Tabel: hilangkan min-width pemaksa scroll; harga tidak lagi terpotong. */
+  .tabel { min-width: 0; font-size: 13px; }
+  .tabel th, .tabel td { padding: 7px 4px; }
+  .tabel .angka { white-space: nowrap; }
 }

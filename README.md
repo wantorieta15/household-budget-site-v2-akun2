@@ -21,15 +21,24 @@ palet ungu terong + krem, navigasi atas + bawah (HP).
 
 Fitur yang benar-benar menghitung:
 
-- **Beranda** — kartu pemasukan / wajib / fleksibel / sisa, donat alokasi,
-  batang sisa Jun–Nov dengan label 1 desimal (Rp 2,8 jt … Rp 3,3 jt).
+- **Beranda** — panel "Untuk juri" (cara menilai dalam 1 menit), kartu
+  pemasukan / wajib / fleksibel / sisa, donat alokasi, batang sisa Jun–Nov
+  dengan label 1 desimal (Rp 2,8 jt … Rp 3,3 jt) dan catatan jujur soal
+  penurunan sisa di Sep.
 - **Rencana** — ubah pemasukan & tiap pos lewat input angka; sisa dan
-  persentase dihitung ulang di semua halaman.
-- **Tujuan** — 4 tujuan tabungan dengan progress bar & ETA bulan; tambah/hapus
-  tujuan; tombol “+ Tambah Rp 100.000” menghitung ulang ETA.
+  persentase dihitung ulang di semua halaman; panel "Cek sehat" (sisa ≥ 15%,
+  wajib ≤ 75%, fleksibel ≤ 15%) dan tombol "Kembalikan semua angka contoh".
+- **Tujuan** — 4 tujuan tabungan dengan progress bar & ETA bulan; panel
+  ringkasan (total alokasi Rp 3.000.000/bulan vs sisa Rp 3.315.000/bulan,
+  cadangan Rp 315.000/bulan); status "Tercapai" saat terkumpul melampaui
+  target; tambah/hapus tujuan; tombol “+ Tambah Rp 100.000” menghitung ulang ETA.
 - **Dana Darurat** — target 6× pos wajib = Rp 79.710.000, terkumpul
-  Rp 31.500.000 (39,5%); 3 skenario: 15 bulan (Feb 2028), 13 bulan (Des 2027),
-  12 bulan (Nov 2027).
+  Rp 31.500.000 (39,5%); tombol "+ Tambah Rp 100.000" (simulasi menabung);
+  3 skenario: 15 bulan (Feb 2028), 13 bulan (Des 2027),
+  12 bulan (Nov 2027); "Cara membaca skenario" sebagai daftar langkah
+  berhitung, plus catatan jujur bahwa skenario mengasumsikan seluruh sisa
+  diarahkan ke darurat (alokasi tujuan dijeda) — kalau tujuan tetap jalan,
+  alokasi darurat tinggal Rp 214.000/bulan dan butuh 226 bulan (Sep 2045).
 - **Belanja** — 10 barang, total Rp 796.000/minggu = Rp 3.184.000/bulan,
   88,4% dari anggaran makan Rp 3.600.000/bulan; checkbox per barang.
 - **Visualisasi** — tren pengeluaran per kategori & perbandingan Sep–Nov.

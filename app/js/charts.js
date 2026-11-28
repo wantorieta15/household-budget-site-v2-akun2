@@ -22,7 +22,7 @@ const WARNA = {
   pemasukan: '#7D3C98',
   grid: '#E5DCC8',
   teks: '#3D1C4E',
-  redup: '#8A7A90',
+  redup: '#6B5A72', // digelapkan dari #8A7A90: label sumbu grafik kini kontras > 4,5:1
 };
 
 // Donat alokasi: segmen + label persen di tengah.
